@@ -290,6 +290,18 @@
         "MSSport(DEL8DE).de2"
 		]
 	},
+    {
+      "name": "Source 5 - EPGenius 32",
+      "url": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg32.xml.gz",
+      "format": "gz",
+      "prefix": "",
+      "channels": [
+		"ARDGRHD.at (m3u4u)",
+		"_DASERST.de (m3u4u)",
+		"ZDFGERH.at (m3u4u)",
+		"_ZDFG.de (m3u4u)"
+		]
+	},
     {		
       "name": "Source 8 - EPGenius 38",
       "url": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg38.xml.gz",

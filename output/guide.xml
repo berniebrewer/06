@@ -89151,11 +89151,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <display-name>FIX &amp; FOXI ᴴᴰ ⁵⁰ᶠᵖˢ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s91390_white_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="HEIMHD.de (m3u4u)"><display-name>DE: HEIMATKANAL</display-name>
-  </channel><channel id="HGTVUK.de (m3u4u)"><display-name>DE: HGTV HD</display-name>
-    <display-name>JOYN: HGTV ᴿᴬᵂ</display-name>
-    <display-name>JOYN: HGTV  ᴿᴬᵂ</display-name>
-    <display-name>PRIME: HGTV ᴿᴬᵂ</display-name>
-    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s21257_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="HSE24G.de (m3u4u)"><display-name>DE: HSE 24 HD</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s91980_gray_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="JUKEBOX.de (m3u4u)"><display-name>DE: JUKE BOX</display-name>
@@ -89204,13 +89199,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s84352_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="PRO7SAT1.de (m3u4u)"><display-name>DE: PROSIEBENSAT.1 UHD</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s120565_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
-  </channel><channel id="QVC2DEH.de (m3u4u)"><display-name>DE: QVC 2 HD</display-name>
-    <display-name>DE: QVC ZWEI UHD</display-name>
-    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s90465_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
-  </channel><channel id="QVCGHD.de (m3u4u)"><display-name>DE: QVC HD</display-name>
-    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s83633_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
-  </channel><channel id="QVCUHD.de (m3u4u)"><display-name>DE: QVC UHD</display-name>
-    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s113659_light_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="DF1HDDE.de (m3u4u)"><display-name>DE: DF1 ᵁᴴᴰ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s149958_white_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="RADBRHD.de (m3u4u)"><display-name>DE: RADIO BREMEN TV</display-name>
@@ -89482,8 +89470,12 @@ Wechselhafte Gezeiten - S01E06</desc>
     <icon src="https://images.open-epg.com/8707.png" />
   </channel><channel id="ZiggoSport5.nl"><display-name>NL: ZIGGO SPORT 5 ᴿᴬᵂ</display-name>
     <icon src="https://images.open-epg.com/8708.png" />
-  </channel><channel id="ZiggoSport6.nl"><display-name>NL: ZIGGO SPORT 6 ᴿᴬᵂ</display-name>
-    <icon src="https://images.open-epg.com/8709.png" />
+  </channel><channel id="KRONEHD.at (m3u4u)"><display-name>JOYN: KRONE.TV ᴿᴬᵂ</display-name>
+    <display-name>AT: KRONE.TV ᴿᴬᵂ (2)</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s117392_white_360w_270h.png?v=4e38200a6eb7653fac13" />
+  </channel><channel id="KURIER.at (m3u4u)"><display-name>JOYN: KURIER TV ᴿᴬᵂ</display-name>
+    <display-name>AT: KURIER TV ᴿᴬᵂ</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s113660_white_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="SAT1GAH.at (m3u4u)"><display-name>JOYN: SAT.1 GOLD ᴿᴬᵂ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s100837_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="SKONF.de (m3u4u)"><display-name>JOYN: SPIEGEL TV KONFLIKTE ᴿᴬᵂ</display-name>
@@ -110785,120 +110777,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <category lang="de">Drama</category>
     <rating>
       <value>6</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261203220000 +0000" stop="20261204020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204020000 +0000" stop="20261204060000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204060000 +0000" stop="20261204100000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204100000 +0000" stop="20261204140000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204140000 +0000" stop="20261204180000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204180000 +0000" stop="20261204220000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204220000 +0000" stop="20261205020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205020000 +0000" stop="20261205060000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205060000 +0000" stop="20261205100000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205100000 +0000" stop="20261205140000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205140000 +0000" stop="20261205180000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205180000 +0000" stop="20261205220000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205220000 +0000" stop="20261206020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206020000 +0000" stop="20261206060000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206060000 +0000" stop="20261206100000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206100000 +0000" stop="20261206140000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206140000 +0000" stop="20261206180000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206180000 +0000" stop="20261206220000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206220000 +0000" stop="20261207020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
     </rating>
   </programme><programme channel="HSE24G.de (m3u4u)" start="20261204000000 +0000" stop="20261204010000 +0000"><title lang="de">Unsere Highlights</title>
     <desc lang="de">Die Sendung präsentiert die beliebtesten und tollsten Produkte des Jahres.</desc>
@@ -135030,706 +134908,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <rating>
       <value>12</value>
     </rating>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204000000 +0000" stop="20261204010000 +0000"><title lang="de">Die Reinigungsprofis: Einfach - Schnell - Sauber</title>
-    <desc lang="de">Die Experten präsentieren die neusten Reiniger und geben zudem wertvolle Tipps zur Raumpflege.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204010000 +0000" stop="20261204020000 +0000"><title lang="de">Baricus - Werkzeuge für Haus und Garten</title>
-    <desc lang="de">In dieser Verkaufssendung dreht sich alles um Werkzeugprodukte von "Baricus" für Haus und Garten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204020000 +0000" stop="20261204030000 +0000"><title lang="de">Elektronische Highlights</title>
-    <desc lang="de">Willkommen auf dem neuesten Stand der Technik! Gezeigt wird ein umfangreiches Angebot der Bereiche Computertechnik, Telekommunikation, Unterhaltungselektronik und Fotografie.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204030000 +0000" stop="20261204040000 +0000"><title lang="de">LocknLock</title>
-    <desc lang="de">Praktisch, hygienisch und eine rundum sichere Aufbewahrung für Lebensmittel sind LocknLock-Dosen. Da sie in unterschiedlichen Formen und Größen erhältlich sind, gibt es für jeden Bedarf eine passende Lösung.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204040000 +0000" stop="20261204050000 +0000"><title lang="de">AQUA CLEAN Reinigen mit Sauerstoff</title>
-    <desc lang="de">Zu Hause in gepflegter Sauberkeit wohlfühlen, auch wenn langwieriges Putzen keinen Spaß macht? Dafür gibt es AQUA CLEAN. Alle Produkte aus diesem Sortiment machen die Haushaltspflege einfacher, denn sie stehen für hohe Effizienz und Qualität.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204050000 +0000" stop="20261204060000 +0000"><title lang="de">DYSON Innovatives Haarstyling</title>
-    <desc lang="de">In dieser Sendung geht es um das Haarstyling- und Beautytool von der Marke Dyson.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204060000 +0000" stop="20261204070000 +0000"><title lang="de">Baricus - Werkzeuge für Haus und Garten</title>
-    <desc lang="de">In dieser Verkaufssendung dreht sich alles um Werkzeugprodukte von "Baricus" für Haus und Garten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204070000 +0000" stop="20261204080000 +0000"><title lang="de">Die Reinigungsprofis: Einfach - Schnell - Sauber</title>
-    <desc lang="de">Die Experten präsentieren die neusten Reiniger und geben zudem wertvolle Tipps zur Raumpflege.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204080000 +0000" stop="20261204090000 +0000"><title lang="de">Weihnachtliches Zuhause</title>
-    <desc lang="de">Alles für ein stimmungsvolles Fest! Mit diesen dekorativen Highlights kann man zu Hause eine festliche und weihnachtliche Atmosphäre schaffen. Jetzt schon alles herrichten und länger daran erfreuen!</desc>
-    <category lang="de">Holiday</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204090000 +0000" stop="20261204100000 +0000"><title lang="de">Elektronische Highlights</title>
-    <desc lang="de">Willkommen auf dem neuesten Stand der Technik! Gezeigt wird ein umfangreiches Angebot der Bereiche Computertechnik, Telekommunikation, Unterhaltungselektronik und Fotografie.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204100000 +0000" stop="20261204110000 +0000"><title lang="de">AQUA CLEAN Reinigen mit Sauerstoff</title>
-    <desc lang="de">Zu Hause in gepflegter Sauberkeit wohlfühlen, auch wenn langwieriges Putzen keinen Spaß macht? Dafür gibt es AQUA CLEAN. Alle Produkte aus diesem Sortiment machen die Haushaltspflege einfacher, denn sie stehen für hohe Effizienz und Qualität.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204110000 +0000" stop="20261204120000 +0000"><title lang="de">Baricus - Werkzeuge für Haus und Garten</title>
-    <desc lang="de">In dieser Verkaufssendung dreht sich alles um Werkzeugprodukte von "Baricus" für Haus und Garten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204120000 +0000" stop="20261204130000 +0000"><title lang="de">DYSON Innovatives Haarstyling</title>
-    <desc lang="de">In dieser Sendung geht es um das Haarstyling- und Beautytool von der Marke Dyson.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204130000 +0000" stop="20261204140000 +0000"><title lang="de">Die Reinigungsprofis: Einfach - Schnell - Sauber</title>
-    <desc lang="de">Die Experten präsentieren die neusten Reiniger und geben zudem wertvolle Tipps zur Raumpflege.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204140000 +0000" stop="20261204150000 +0000"><title lang="de">AQUA CLEAN Reinigen mit Sauerstoff</title>
-    <desc lang="de">Zu Hause in gepflegter Sauberkeit wohlfühlen, auch wenn langwieriges Putzen keinen Spaß macht? Dafür gibt es AQUA CLEAN. Alle Produkte aus diesem Sortiment machen die Haushaltspflege einfacher, denn sie stehen für hohe Effizienz und Qualität.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204150000 +0000" stop="20261204160000 +0000"><title lang="de">Weihnachtliches Zuhause</title>
-    <desc lang="de">Alles für ein stimmungsvolles Fest! Mit diesen dekorativen Highlights kann man zu Hause eine festliche und weihnachtliche Atmosphäre schaffen. Jetzt schon alles herrichten und länger daran erfreuen!</desc>
-    <category lang="de">Holiday</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204160000 +0000" stop="20261204170000 +0000"><title lang="de">Elektronische Highlights</title>
-    <desc lang="de">Willkommen auf dem neuesten Stand der Technik! Gezeigt wird ein umfangreiches Angebot der Bereiche Computertechnik, Telekommunikation, Unterhaltungselektronik und Fotografie.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204170000 +0000" stop="20261204180000 +0000"><title lang="de">CASA FONDO Fußmatten</title>
-    <desc lang="de">Der Hersteller „Casa Fondo" bietet eine große Auswahl an dekorativen, modernen und hochwertigen Fußmatten, Teppichen und Läufern an. Die weichen, flauschigen Bodenbeläge mit stilvoller Optik bestehen aus pflegeleichten Materialien.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204180000 +0000" stop="20261204190000 +0000"><title lang="de">BOFROST Tiefkühl-Vielfalt</title>
-    <desc lang="de">In dieser Sendung werden die neusten Lebensmittel von Bofrost vorgestellt und verkauft.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204190000 +0000" stop="20261204200000 +0000"><title lang="de">AQUA CLEAN Reinigen mit Sauerstoff</title>
-    <desc lang="de">Zu Hause in gepflegter Sauberkeit wohlfühlen, auch wenn langwieriges Putzen keinen Spaß macht? Dafür gibt es AQUA CLEAN. Alle Produkte aus diesem Sortiment machen die Haushaltspflege einfacher, denn sie stehen für hohe Effizienz und Qualität.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204200000 +0000" stop="20261204210000 +0000"><title lang="de">Die Reinigungsprofis: Einfach - Schnell - Sauber</title>
-    <desc lang="de">Die Experten präsentieren die neusten Reiniger und geben zudem wertvolle Tipps zur Raumpflege.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204210000 +0000" stop="20261204220000 +0000"><title lang="de">Weihnachtliches Zuhause</title>
-    <desc lang="de">Alles für ein stimmungsvolles Fest! Mit diesen dekorativen Highlights kann man zu Hause eine festliche und weihnachtliche Atmosphäre schaffen. Jetzt schon alles herrichten und länger daran erfreuen!</desc>
-    <category lang="de">Holiday</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204220000 +0000" stop="20261204230000 +0000"><title lang="de">Elektronische Highlights</title>
-    <desc lang="de">Willkommen auf dem neuesten Stand der Technik! Gezeigt wird ein umfangreiches Angebot der Bereiche Computertechnik, Telekommunikation, Unterhaltungselektronik und Fotografie.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261204230000 +0000" stop="20261205000000 +0000"><title lang="de">DENIM &amp; CO. Fashion</title>
-    <desc lang="de">Als feminine Casual Mode präsentiert sich die Kollektion von DENIM &amp; CO. Es handelt sich um unkomplizierte Basics mit moderner Note. Die kombinationsfreudige Kollektion, die Jeans, Shirts, Pullover, Jacken und mehr bietet, ist ideal für alle.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205000000 +0000" stop="20261205010000 +0000"><title lang="de">Badtextilien &amp; Accessoires</title>
-    <desc lang="de">Exzellente Qualitäten und schöne Designs für das Bad. Die Heimtextilien und Accessoires verwandeln das Bad in eine Wohlfühl-Oase. Die Badtextilien zeichnen sich durch lange Haltbarkeit und enorme Saugfähigkeit aus.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205010000 +0000" stop="20261205020000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205020000 +0000" stop="20261205030000 +0000"><title lang="de">Haushaltsgeräte</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren ein ausgedehntes Produktsortiment an Haushaltsgeräten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205030000 +0000" stop="20261205040000 +0000"><title lang="de">Beautygeschenke</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren zeitlose Schönheit zum Schenken und Genießen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205040000 +0000" stop="20261205050000 +0000"><title lang="de">Get the Designer Look!</title>
-    <desc lang="de">Präsentiert werden Trends von Stardesignern wie Thomas Rath, Jette Joop, Uta Raasch und anderen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205050000 +0000" stop="20261205060000 +0000"><title lang="de">Badtextilien &amp; Accessoires</title>
-    <desc lang="de">Exzellente Qualitäten und schöne Designs für das Bad. Die Heimtextilien und Accessoires verwandeln das Bad in eine Wohlfühl-Oase. Die Badtextilien zeichnen sich durch lange Haltbarkeit und enorme Saugfähigkeit aus.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205060000 +0000" stop="20261205070000 +0000"><title lang="de">Via Milano Fashion Shop</title>
-    <desc lang="de">Nach dem Motto Lebenslust zum Anziehen präsentiert die bekannte Stylistin Astrid Rudolph das Lifestyle-Konzept VIA MILANO. Gezeigt wird elegante, feminine Mode inspiriert von den Laufstegen der italienischen Modemetropole Mailand.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205070000 +0000" stop="20261205080000 +0000"><title lang="de">DENIM &amp; CO. Fashion</title>
-    <desc lang="de">Als feminine Casual Mode präsentiert sich die Kollektion von DENIM &amp; CO. Es handelt sich um unkomplizierte Basics mit moderner Note. Die kombinationsfreudige Kollektion, die Jeans, Shirts, Pullover, Jacken und mehr bietet, ist ideal für alle.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205080000 +0000" stop="20261205090000 +0000"><title lang="de">Haushaltsgeräte</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren ein ausgedehntes Produktsortiment an Haushaltsgeräten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205090000 +0000" stop="20261205100000 +0000"><title lang="de">DYSON Innovatives Haarstyling</title>
-    <desc lang="de">In dieser Sendung geht es um das Haarstyling- und Beautytool von der Marke Dyson.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205100000 +0000" stop="20261205110000 +0000"><title lang="de">Beautygeschenke</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren zeitlose Schönheit zum Schenken und Genießen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205110000 +0000" stop="20261205120000 +0000"><title lang="de">Via Milano Fashion Shop</title>
-    <desc lang="de">Nach dem Motto Lebenslust zum Anziehen präsentiert die bekannte Stylistin Astrid Rudolph das Lifestyle-Konzept VIA MILANO. Gezeigt wird elegante, feminine Mode inspiriert von den Laufstegen der italienischen Modemetropole Mailand.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205120000 +0000" stop="20261205130000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205130000 +0000" stop="20261205140000 +0000"><title lang="de">Haushaltsgeräte</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren ein ausgedehntes Produktsortiment an Haushaltsgeräten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205140000 +0000" stop="20261205150000 +0000"><title lang="de">Get the Designer Look!</title>
-    <desc lang="de">Präsentiert werden Trends von Stardesignern wie Thomas Rath, Jette Joop, Uta Raasch und anderen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205150000 +0000" stop="20261205160000 +0000"><title lang="de">DENIM &amp; CO. Fashion</title>
-    <desc lang="de">Als feminine Casual Mode präsentiert sich die Kollektion von DENIM &amp; CO. Es handelt sich um unkomplizierte Basics mit moderner Note. Die kombinationsfreudige Kollektion, die Jeans, Shirts, Pullover, Jacken und mehr bietet, ist ideal für alle.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205160000 +0000" stop="20261205170000 +0000"><title lang="de">Beautygeschenke</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren zeitlose Schönheit zum Schenken und Genießen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205170000 +0000" stop="20261205180000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205180000 +0000" stop="20261205190000 +0000"><title lang="de">Badtextilien &amp; Accessoires</title>
-    <desc lang="de">Exzellente Qualitäten und schöne Designs für das Bad. Die Heimtextilien und Accessoires verwandeln das Bad in eine Wohlfühl-Oase. Die Badtextilien zeichnen sich durch lange Haltbarkeit und enorme Saugfähigkeit aus.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205190000 +0000" stop="20261205200000 +0000"><title lang="de">VERISURE Smart alarms (TBD)</title>
-    <desc lang="de">In dieser Verkaufssendung werden Sicherheitssysteme und Alarmanlagen der Marke Verisure vorgestellt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205200000 +0000" stop="20261205210000 +0000"><title lang="de">Haushaltsgeräte</title>
-    <desc lang="de">Die Experten dieser Sendung präsentieren ein ausgedehntes Produktsortiment an Haushaltsgeräten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205210000 +0000" stop="20261205220000 +0000"><title lang="de">Via Milano Fashion Shop</title>
-    <desc lang="de">Nach dem Motto Lebenslust zum Anziehen präsentiert die bekannte Stylistin Astrid Rudolph das Lifestyle-Konzept VIA MILANO. Gezeigt wird elegante, feminine Mode inspiriert von den Laufstegen der italienischen Modemetropole Mailand.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205220000 +0000" stop="20261205230000 +0000"><title lang="de">Get the Designer Look!</title>
-    <desc lang="de">Präsentiert werden Trends von Stardesignern wie Thomas Rath, Jette Joop, Uta Raasch und anderen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261205230000 +0000" stop="20261206000000 +0000"><title lang="de">Alltagsprobleme fix gelöst!</title>
-    <desc lang="de">In dieser Werbesendung werden die verschiedensten Artikel zum Verkauf angeboten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206000000 +0000" stop="20261206010000 +0000"><title lang="de">DYSON - Innovative Technologien erleben</title>
-    <desc lang="de">Die kraftvollen Sauger der britischen Marke Dyson mit patentierter Zyklon-Technologie ermöglichen eine effiziente und unkomplizierte Reinigung der unterschiedlichsten Oberflächen. Dabei werden keine Ersatzbeutel oder neue Filter benötigt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206010000 +0000" stop="20261206020000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206020000 +0000" stop="20261206030000 +0000"><title lang="de">Hensslers schnelle Nummer</title>
-    <desc lang="de">Der Kochexperte Steffen Henssler stellt leckere, schnelle Rezepte zum Nachkochen vor. Unter anderem spricht er dabei über die neuesten Trends sowie über vegetarische Gerichte, Salate, Desserts, Fleisch- und Fischkreationen.</desc>
-    <category lang="de">Cooking</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206030000 +0000" stop="20261206040000 +0000"><title lang="de">Alltagsprobleme fix gelöst!</title>
-    <desc lang="de">In dieser Werbesendung werden die verschiedensten Artikel zum Verkauf angeboten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206040000 +0000" stop="20261206050000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206050000 +0000" stop="20261206060000 +0000"><title lang="de">DYSON - Innovative Technologien erleben</title>
-    <desc lang="de">Die kraftvollen Sauger der britischen Marke Dyson mit patentierter Zyklon-Technologie ermöglichen eine effiziente und unkomplizierte Reinigung der unterschiedlichsten Oberflächen. Dabei werden keine Ersatzbeutel oder neue Filter benötigt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206060000 +0000" stop="20261206070000 +0000"><title lang="de">Haushaltshelfer</title>
-    <desc lang="de">In der Sendung werden praktische Haushaltshelfer vorgestellt und wertvolle Tipps gegeben.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206070000 +0000" stop="20261206080000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206080000 +0000" stop="20261206090000 +0000"><title lang="de">Hensslers schnelle Nummer</title>
-    <desc lang="de">Der Kochexperte Steffen Henssler stellt leckere, schnelle Rezepte zum Nachkochen vor. Unter anderem spricht er dabei über die neuesten Trends sowie über vegetarische Gerichte, Salate, Desserts, Fleisch- und Fischkreationen.</desc>
-    <category lang="de">Cooking</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206090000 +0000" stop="20261206100000 +0000"><title lang="de">Alltagsprobleme fix gelöst!</title>
-    <desc lang="de">In dieser Werbesendung werden die verschiedensten Artikel zum Verkauf angeboten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206100000 +0000" stop="20261206110000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206110000 +0000" stop="20261206120000 +0000"><title lang="de">Haushaltshelfer</title>
-    <desc lang="de">In der Sendung werden praktische Haushaltshelfer vorgestellt und wertvolle Tipps gegeben.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206120000 +0000" stop="20261206130000 +0000"><title lang="de">DYSON - Innovative Technologien erleben</title>
-    <desc lang="de">Die kraftvollen Sauger der britischen Marke Dyson mit patentierter Zyklon-Technologie ermöglichen eine effiziente und unkomplizierte Reinigung der unterschiedlichsten Oberflächen. Dabei werden keine Ersatzbeutel oder neue Filter benötigt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206130000 +0000" stop="20261206140000 +0000"><title lang="de">Badtextilien &amp; Accessoires</title>
-    <desc lang="de">Exzellente Qualitäten und schöne Designs für das Bad. Die Heimtextilien und Accessoires verwandeln das Bad in eine Wohlfühl-Oase. Die Badtextilien zeichnen sich durch lange Haltbarkeit und enorme Saugfähigkeit aus.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206140000 +0000" stop="20261206150000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206150000 +0000" stop="20261206160000 +0000"><title lang="de">Hensslers schnelle Nummer</title>
-    <desc lang="de">Der Kochexperte Steffen Henssler stellt leckere, schnelle Rezepte zum Nachkochen vor. Unter anderem spricht er dabei über die neuesten Trends sowie über vegetarische Gerichte, Salate, Desserts, Fleisch- und Fischkreationen.</desc>
-    <category lang="de">Cooking</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206160000 +0000" stop="20261206170000 +0000"><title lang="de">Haushaltshelfer</title>
-    <desc lang="de">In der Sendung werden praktische Haushaltshelfer vorgestellt und wertvolle Tipps gegeben.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206170000 +0000" stop="20261206180000 +0000"><title lang="de">Alltagsprobleme fix gelöst!</title>
-    <desc lang="de">In dieser Werbesendung werden die verschiedensten Artikel zum Verkauf angeboten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206180000 +0000" stop="20261206190000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206190000 +0000" stop="20261206200000 +0000"><title lang="de">Haushaltshelfer</title>
-    <desc lang="de">In der Sendung werden praktische Haushaltshelfer vorgestellt und wertvolle Tipps gegeben.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206200000 +0000" stop="20261206210000 +0000"><title lang="de">DYSON - Innovative Technologien erleben</title>
-    <desc lang="de">Die kraftvollen Sauger der britischen Marke Dyson mit patentierter Zyklon-Technologie ermöglichen eine effiziente und unkomplizierte Reinigung der unterschiedlichsten Oberflächen. Dabei werden keine Ersatzbeutel oder neue Filter benötigt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206210000 +0000" stop="20261206220000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206220000 +0000" stop="20261206230000 +0000"><title lang="de">Hensslers schnelle Nummer</title>
-    <desc lang="de">Der Kochexperte Steffen Henssler stellt leckere, schnelle Rezepte zum Nachkochen vor. Unter anderem spricht er dabei über die neuesten Trends sowie über vegetarische Gerichte, Salate, Desserts, Fleisch- und Fischkreationen.</desc>
-    <category lang="de">Cooking</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme><programme channel="QVC2DEH.de (m3u4u)" start="20261206230000 +0000" stop="20261207000000 +0000"><title lang="de">AROMA OLYMP Feinkost aus Griechenland</title>
-    <desc lang="de">Es wird griechischer Bergtee, Balsamico und Kräuter gezeigt. Es ist Feinkost in Bioqualität.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204000000 +0000" stop="20261204010000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204010000 +0000" stop="20261204020000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204020000 +0000" stop="20261204030000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204030000 +0000" stop="20261204040000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204040000 +0000" stop="20261204050000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204050000 +0000" stop="20261204060000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204060000 +0000" stop="20261204070000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204070000 +0000" stop="20261204080000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204080000 +0000" stop="20261204090000 +0000"><title lang="de">DENIM &amp; CO. Fashion</title>
-    <desc lang="de">Wer DENIM &amp; CO. liebt, sollte heute einschalten! Denn zum Saisonende haben wir ausgesuchte Mode-Highlights der beliebten Marke stark im Preis gesenkt. Wir zeigen feminine Fashion für den Alltag, in der man sich einfach wohlfühlt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204090000 +0000" stop="20261204100000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204100000 +0000" stop="20261204110000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204110000 +0000" stop="20261204120000 +0000"><title lang="de">CASA FONDO Fußmatten</title>
-    <sub-title lang="de">Dekoration trifft Funktion</sub-title>
-    <desc lang="de">Der Hersteller „Casa Fondo" bietet eine große Auswahl an dekorativen, modernen und hochwertigen Fußmatten, Teppichen und Läufern an. Die weichen, flauschigen Bodenbeläge mit stilvoller Optik bestehen aus pflegeleichten Materialien.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204120000 +0000" stop="20261204130000 +0000"><title lang="de">DAWID by Dawid Tomaszewski Fashion</title>
-    <desc lang="de">Designer Dawid Tomaszewski präsentiert seine Mix-&amp;-Match-Kollektion. Hochwertige Materialien, handwerkliches Know-how sowie die ausgeprägte Liebe zum Detail machen die Marke zu einem luxuriösen Ready-to-Wear-Label mit Couture Appeal.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204130000 +0000" stop="20261204140000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204140000 +0000" stop="20261204150000 +0000"><title lang="de">STEFFEN SCHRAUT Luxury Fashion</title>
-    <desc lang="de">Luxuriös, zeitlos, modern: Der deutsche Trendscout und Modemacher Steffen Schraut vereint in seiner nach ihm benannten Marke nicht nur visionäre Designermode mit luxuriösen Stoffen, sondern schafft auch selbstbewusste Styles von morgen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204150000 +0000" stop="20261204160000 +0000"><title lang="de">DIAMOUR Luxury Diamonds</title>
-    <sub-title lang="de">Diamantschmuck in großer Vielfalt</sub-title>
-    <desc lang="de">Die Marke Diamour steht für luxuriösen Diamantschmuck in unterschiedlichsten Designs.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204160000 +0000" stop="20261204170000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204170000 +0000" stop="20261204180000 +0000"><title lang="de">Elizabeth Grant Anti Aging Kosmetik</title>
-    <sub-title lang="de">Anti-Aging mit Torricelumn</sub-title>
-    <desc lang="de">Seit 1958 produziert die Kanadierin Elizabeth Grant erstklassige Pflege für jeden Hauttyp: Problemlöser bei Alltagserscheinungen und Anti-Aging-Produkte für die Reduzierung von Fältchen. Elizabeth Grants Geheimrezept: der Inhaltsstoff Torricelumn.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204180000 +0000" stop="20261204190000 +0000"><title lang="de">Elizabeth Grant Anti Aging Kosmetik</title>
-    <sub-title lang="de">Anti-Aging mit Torricelumn</sub-title>
-    <desc lang="de">Seit 1958 produziert die Kanadierin Elizabeth Grant erstklassige Pflege für jeden Hauttyp: Problemlöser bei Alltagserscheinungen und Anti-Aging-Produkte für die Reduzierung von Fältchen. Elizabeth Grants Geheimrezept: der Inhaltsstoff Torricelumn.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204190000 +0000" stop="20261204200000 +0000"><title lang="de">Fashion Night</title>
-    <sub-title lang="de">Aktuelle Modetrends</sub-title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204200000 +0000" stop="20261204210000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204210000 +0000" stop="20261204220000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204220000 +0000" stop="20261204230000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261204230000 +0000" stop="20261205000000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205000000 +0000" stop="20261205010000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205010000 +0000" stop="20261205020000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205020000 +0000" stop="20261205030000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205030000 +0000" stop="20261205040000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205040000 +0000" stop="20261205050000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205050000 +0000" stop="20261205060000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205060000 +0000" stop="20261205070000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205070000 +0000" stop="20261205080000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205080000 +0000" stop="20261205090000 +0000"><title lang="de">EASIYO - Joghurt selbst gemacht</title>
-    <desc lang="de">EASIYO bietet eine einfache Möglichkeit, in wenigen Schritten schmackhaften Joghurt selbst herzustellen. Man benötigt lediglich den Joghurtbereiter und Joghurt in Pulverform von EASIYO.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205090000 +0000" stop="20261205100000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205100000 +0000" stop="20261205110000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205110000 +0000" stop="20261205120000 +0000"><title lang="de">DER KEKSBÄCKER Traditionsbäckerei</title>
-    <desc lang="de">Hier freut sich der Gaumen! Über ein exklusiv zusammengestelltes Sortiment an Gebäck des deutschen Traditionsunternehmens Der Keksbäcker.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205120000 +0000" stop="20261205130000 +0000"><title lang="de">HOFKÜCHERL authentischer Genuss</title>
-    <desc lang="de">Erlesene Delikatessen mit Charakter, Geschichte und Geschmack! Die HOFKÜCHERL präsentiert alpine und regionale Spezialitäten aus kleinen handwerklichen Betrieben und sorgt dabei für süße und herzhafte Genussmomente aus traditioneller Herstellung.</desc>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205130000 +0000" stop="20261205140000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205140000 +0000" stop="20261205150000 +0000"><title lang="de">WICKLEIN Traditionsgebäck</title>
-    <desc lang="de">Angeboten werden original Nürnberger Lebkuchen und Gebäckspezialitäten des deutschen Traditionsunternehmens "Wicklein". Hochwertige Zutaten, sorgfältige und schonende Verarbeitung und Original-Familienrezepturen garantieren höchsten Genuss.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205150000 +0000" stop="20261205160000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205160000 +0000" stop="20261205170000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205170000 +0000" stop="20261205180000 +0000"><title lang="de">EASIYO - Joghurt selbst gemacht</title>
-    <desc lang="de">EASIYO bietet eine einfache Möglichkeit, in wenigen Schritten schmackhaften Joghurt selbst herzustellen. Man benötigt lediglich den Joghurtbereiter und Joghurt in Pulverform von EASIYO.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205180000 +0000" stop="20261205190000 +0000"><title lang="de">HOFKÜCHERL authentischer Genuss</title>
-    <desc lang="de">Erlesene Delikatessen mit Charakter, Geschichte und Geschmack! Die HOFKÜCHERL präsentiert alpine und regionale Spezialitäten aus kleinen handwerklichen Betrieben und sorgt dabei für süße und herzhafte Genussmomente aus traditioneller Herstellung.</desc>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205190000 +0000" stop="20261205200000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205200000 +0000" stop="20261205210000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205210000 +0000" stop="20261205220000 +0000"><title lang="de">SCHWARZWALD-MANUFAKTUR TANNENGLÜCK Fleisch- &amp; Wurstwaren</title>
-    <desc lang="de">Genussküche.</desc>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205220000 +0000" stop="20261205230000 +0000"><title lang="de">Affentaler Wein</title>
-    <desc lang="de">Badischer Wein, an sich schon eine Köstlichkeit, kommt hier in ausgefallenen Sammlerflaschen! Die AFFENTALER Wein-Genossenschaft versorgt dich mit ausgezeichneten Weiß-, Rot- und Roséweinen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261205230000 +0000" stop="20261206000000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206000000 +0000" stop="20261206010000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206010000 +0000" stop="20261206020000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206020000 +0000" stop="20261206030000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206030000 +0000" stop="20261206040000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206040000 +0000" stop="20261206050000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206050000 +0000" stop="20261206060000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206060000 +0000" stop="20261206070000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206070000 +0000" stop="20261206080000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206080000 +0000" stop="20261206090000 +0000"><title lang="de">Kipling Taschen</title>
-    <sub-title lang="de">So kommt Stil zum Tragen</sub-title>
-    <desc lang="de">Die belgische Marke KIPLING® bietet ein umfangreiches Sortiment an Casual-Taschen aus Nylon und passende Accessoires. Die Firma ist weltweit Marktführer im Bereich Nylontaschen und überzeugt durch verspielte und kreative Designs.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206090000 +0000" stop="20261206100000 +0000"><title lang="de">Adventsfrühstück</title>
-    <desc lang="de">Was ist schöner als ein gemütliches Frühstück an einem Sonntag? Richtig: Ein gemütliches Frühstück an einem Adventssonntag! Valeska Spickenbom und Carsten Bänsch laden dich deshalb ein, ganz entspannt Inspirationen für Weihnachtsdeko zu entdecken.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206100000 +0000" stop="20261206110000 +0000"><title lang="de">Adventsfrühstück</title>
-    <desc lang="de">Was ist schöner als ein gemütliches Frühstück an einem Sonntag? Richtig: Ein gemütliches Frühstück an einem Adventssonntag! Valeska Spickenbom und Carsten Bänsch laden dich deshalb ein, ganz entspannt Inspirationen für Weihnachtsdeko zu entdecken.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206110000 +0000" stop="20261206120000 +0000"><title lang="de">Hensslers Schnelle Nummer: Qualität Für Genuss</title>
-    <desc lang="de">In der Sendung werden verschiedene Artikel von Steffen Henssler zum Kochen präsentiert.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206120000 +0000" stop="20261206130000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206130000 +0000" stop="20261206140000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206140000 +0000" stop="20261206150000 +0000"><title lang="de">Mont Chalet: Heimtextilien im Felldesign</title>
-    <sub-title lang="de">Kuscheliges in Luxusqualität</sub-title>
-    <desc lang="de">MONT CHALET bietet luxuriöse Heimtextilien aus kuscheligem Fellimitat in begeisternder Vielfalt. Im Mittelpunkt stehen hochwertige - oftmals aufeinander abgestimmte - Heimdecken, Plaids, gefüllten Kissen u. Kissenhüllen, Heizdecken, Fuß-, Nieren.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206150000 +0000" stop="20261206160000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206160000 +0000" stop="20261206170000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <sub-title lang="de">Jubiläumsshow</sub-title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206170000 +0000" stop="20261206180000 +0000"><title lang="de">ahuhu Haarpflege &amp; Haarstyling</title>
-    <desc lang="de">Ahuhu - das klingt nach Hawaii, langen Stränden, tropischen Früchten und Surfern im Meer. Und tatsächlich: In den hochwertigen und natürlichen ahuhu organic hair care Haarpflegeprodukten ist die hawaiianische Ahuhu-Pflanze enthalten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206180000 +0000" stop="20261206190000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206190000 +0000" stop="20261206200000 +0000"><title lang="de">Kipling Taschen</title>
-    <sub-title lang="de">So kommt Stil zum Tragen</sub-title>
-    <desc lang="de">Die belgische Marke KIPLING® bietet ein umfangreiches Sortiment an Casual-Taschen aus Nylon und passende Accessoires. Die Firma ist weltweit Marktführer im Bereich Nylontaschen und überzeugt durch verspielte und kreative Designs.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206200000 +0000" stop="20261206210000 +0000"><title lang="de">PLATINITY Schmuckkollektion</title>
-    <sub-title lang="de">Das kostbarste Edelmetall der Welt</sub-title>
-    <desc lang="de">Schmuck aus 950er oder 999er Platin, dem kostbarsten Edelmetall der Welt. Gezeigt werden sowohl reiner Platinschmuck als auch Schmuckstücke mit hochwertigen Diamanten und farbigen Edelsteinen. Luxus, der verführt!</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206210000 +0000" stop="20261206220000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206220000 +0000" stop="20261206230000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCGHD.de (m3u4u)" start="20261206230000 +0000" stop="20261207000000 +0000"><title lang="de">BÄRBEL DREXEL Natürlich Natur</title>
-    <sub-title lang="de">Rein natürliche Nahrungsergänzung</sub-title>
-    <desc lang="de">Seit 1996 steht BÄRBEL DREXEL für naturreine Premiumqualität und pflanzliche Rezepturen aus dem eigenen Naturlabor. Jedes Produkt wird sorgfältig vom erfahrenen Heilpraktiker-Team entwickelt - aus Liebe zur Natur und mit dem Anspruch.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204000000 +0000" stop="20261204010000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204010000 +0000" stop="20261204020000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204020000 +0000" stop="20261204030000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204030000 +0000" stop="20261204040000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204040000 +0000" stop="20261204050000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204050000 +0000" stop="20261204060000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204060000 +0000" stop="20261204070000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204070000 +0000" stop="20261204080000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204080000 +0000" stop="20261204090000 +0000"><title lang="de">DENIM &amp; CO. Fashion</title>
-    <desc lang="de">Wer DENIM &amp; CO. liebt, sollte heute einschalten! Denn zum Saisonende haben wir ausgesuchte Mode-Highlights der beliebten Marke stark im Preis gesenkt. Wir zeigen feminine Fashion für den Alltag, in der man sich einfach wohlfühlt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204090000 +0000" stop="20261204100000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204100000 +0000" stop="20261204110000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204110000 +0000" stop="20261204120000 +0000"><title lang="de">CASA FONDO Fußmatten</title>
-    <sub-title lang="de">Dekoration trifft Funktion</sub-title>
-    <desc lang="de">Der Hersteller „Casa Fondo" bietet eine große Auswahl an dekorativen, modernen und hochwertigen Fußmatten, Teppichen und Läufern an. Die weichen, flauschigen Bodenbeläge mit stilvoller Optik bestehen aus pflegeleichten Materialien.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204120000 +0000" stop="20261204130000 +0000"><title lang="de">DAWID by Dawid Tomaszewski Fashion</title>
-    <desc lang="de">Designer Dawid Tomaszewski präsentiert seine Mix-&amp;-Match-Kollektion. Hochwertige Materialien, handwerkliches Know-how sowie die ausgeprägte Liebe zum Detail machen die Marke zu einem luxuriösen Ready-to-Wear-Label mit Couture Appeal.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204130000 +0000" stop="20261204140000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204140000 +0000" stop="20261204150000 +0000"><title lang="de">STEFFEN SCHRAUT Luxury Fashion</title>
-    <desc lang="de">Luxuriös, zeitlos, modern: Der deutsche Trendscout und Modemacher Steffen Schraut vereint in seiner nach ihm benannten Marke nicht nur visionäre Designermode mit luxuriösen Stoffen, sondern schafft auch selbstbewusste Styles von morgen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204150000 +0000" stop="20261204160000 +0000"><title lang="de">DIAMOUR Luxury Diamonds</title>
-    <sub-title lang="de">Diamantschmuck in großer Vielfalt</sub-title>
-    <desc lang="de">Die Marke Diamour steht für luxuriösen Diamantschmuck in unterschiedlichsten Designs.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204160000 +0000" stop="20261204170000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204170000 +0000" stop="20261204180000 +0000"><title lang="de">Elizabeth Grant Anti Aging Kosmetik</title>
-    <sub-title lang="de">Anti-Aging mit Torricelumn</sub-title>
-    <desc lang="de">Seit 1958 produziert die Kanadierin Elizabeth Grant erstklassige Pflege für jeden Hauttyp: Problemlöser bei Alltagserscheinungen und Anti-Aging-Produkte für die Reduzierung von Fältchen. Elizabeth Grants Geheimrezept: der Inhaltsstoff Torricelumn.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204180000 +0000" stop="20261204190000 +0000"><title lang="de">Elizabeth Grant Anti Aging Kosmetik</title>
-    <sub-title lang="de">Anti-Aging mit Torricelumn</sub-title>
-    <desc lang="de">Seit 1958 produziert die Kanadierin Elizabeth Grant erstklassige Pflege für jeden Hauttyp: Problemlöser bei Alltagserscheinungen und Anti-Aging-Produkte für die Reduzierung von Fältchen. Elizabeth Grants Geheimrezept: der Inhaltsstoff Torricelumn.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204190000 +0000" stop="20261204200000 +0000"><title lang="de">Fashion Night</title>
-    <sub-title lang="de">Aktuelle Modetrends</sub-title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204200000 +0000" stop="20261204210000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204210000 +0000" stop="20261204220000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204220000 +0000" stop="20261204230000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204230000 +0000" stop="20261205000000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205000000 +0000" stop="20261205010000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205010000 +0000" stop="20261205020000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205020000 +0000" stop="20261205030000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205030000 +0000" stop="20261205040000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205040000 +0000" stop="20261205050000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205050000 +0000" stop="20261205060000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205060000 +0000" stop="20261205070000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205070000 +0000" stop="20261205080000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205080000 +0000" stop="20261205090000 +0000"><title lang="de">EASIYO - Joghurt selbst gemacht</title>
-    <desc lang="de">EASIYO bietet eine einfache Möglichkeit, in wenigen Schritten schmackhaften Joghurt selbst herzustellen. Man benötigt lediglich den Joghurtbereiter und Joghurt in Pulverform von EASIYO.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205090000 +0000" stop="20261205100000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205100000 +0000" stop="20261205110000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205110000 +0000" stop="20261205120000 +0000"><title lang="de">DER KEKSBÄCKER Traditionsbäckerei</title>
-    <desc lang="de">Hier freut sich der Gaumen! Über ein exklusiv zusammengestelltes Sortiment an Gebäck des deutschen Traditionsunternehmens Der Keksbäcker.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205120000 +0000" stop="20261205130000 +0000"><title lang="de">HOFKÜCHERL authentischer Genuss</title>
-    <desc lang="de">Erlesene Delikatessen mit Charakter, Geschichte und Geschmack! Die HOFKÜCHERL präsentiert alpine und regionale Spezialitäten aus kleinen handwerklichen Betrieben und sorgt dabei für süße und herzhafte Genussmomente aus traditioneller Herstellung.</desc>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205130000 +0000" stop="20261205140000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205140000 +0000" stop="20261205150000 +0000"><title lang="de">WICKLEIN Traditionsgebäck</title>
-    <desc lang="de">Angeboten werden original Nürnberger Lebkuchen und Gebäckspezialitäten des deutschen Traditionsunternehmens "Wicklein". Hochwertige Zutaten, sorgfältige und schonende Verarbeitung und Original-Familienrezepturen garantieren höchsten Genuss.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205150000 +0000" stop="20261205160000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205160000 +0000" stop="20261205170000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205170000 +0000" stop="20261205180000 +0000"><title lang="de">EASIYO - Joghurt selbst gemacht</title>
-    <desc lang="de">EASIYO bietet eine einfache Möglichkeit, in wenigen Schritten schmackhaften Joghurt selbst herzustellen. Man benötigt lediglich den Joghurtbereiter und Joghurt in Pulverform von EASIYO.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205180000 +0000" stop="20261205190000 +0000"><title lang="de">HOFKÜCHERL authentischer Genuss</title>
-    <desc lang="de">Erlesene Delikatessen mit Charakter, Geschichte und Geschmack! Die HOFKÜCHERL präsentiert alpine und regionale Spezialitäten aus kleinen handwerklichen Betrieben und sorgt dabei für süße und herzhafte Genussmomente aus traditioneller Herstellung.</desc>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205190000 +0000" stop="20261205200000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205200000 +0000" stop="20261205210000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205210000 +0000" stop="20261205220000 +0000"><title lang="de">SCHWARZWALD-MANUFAKTUR TANNENGLÜCK Fleisch- &amp; Wurstwaren</title>
-    <desc lang="de">Genussküche.</desc>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205220000 +0000" stop="20261205230000 +0000"><title lang="de">Affentaler Wein</title>
-    <desc lang="de">Badischer Wein, an sich schon eine Köstlichkeit, kommt hier in ausgefallenen Sammlerflaschen! Die AFFENTALER Wein-Genossenschaft versorgt dich mit ausgezeichneten Weiß-, Rot- und Roséweinen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205230000 +0000" stop="20261206000000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206000000 +0000" stop="20261206010000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206010000 +0000" stop="20261206020000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206020000 +0000" stop="20261206030000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206030000 +0000" stop="20261206040000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206040000 +0000" stop="20261206050000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206050000 +0000" stop="20261206060000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206060000 +0000" stop="20261206070000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206070000 +0000" stop="20261206080000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206080000 +0000" stop="20261206090000 +0000"><title lang="de">Kipling Taschen</title>
-    <sub-title lang="de">So kommt Stil zum Tragen</sub-title>
-    <desc lang="de">Die belgische Marke KIPLING® bietet ein umfangreiches Sortiment an Casual-Taschen aus Nylon und passende Accessoires. Die Firma ist weltweit Marktführer im Bereich Nylontaschen und überzeugt durch verspielte und kreative Designs.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206090000 +0000" stop="20261206100000 +0000"><title lang="de">Adventsfrühstück</title>
-    <desc lang="de">Was ist schöner als ein gemütliches Frühstück an einem Sonntag? Richtig: Ein gemütliches Frühstück an einem Adventssonntag! Valeska Spickenbom und Carsten Bänsch laden dich deshalb ein, ganz entspannt Inspirationen für Weihnachtsdeko zu entdecken.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206100000 +0000" stop="20261206110000 +0000"><title lang="de">Adventsfrühstück</title>
-    <desc lang="de">Was ist schöner als ein gemütliches Frühstück an einem Sonntag? Richtig: Ein gemütliches Frühstück an einem Adventssonntag! Valeska Spickenbom und Carsten Bänsch laden dich deshalb ein, ganz entspannt Inspirationen für Weihnachtsdeko zu entdecken.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206110000 +0000" stop="20261206120000 +0000"><title lang="de">Hensslers Schnelle Nummer: Qualität Für Genuss</title>
-    <desc lang="de">In der Sendung werden verschiedene Artikel von Steffen Henssler zum Kochen präsentiert.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206120000 +0000" stop="20261206130000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206130000 +0000" stop="20261206140000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206140000 +0000" stop="20261206150000 +0000"><title lang="de">Mont Chalet: Heimtextilien im Felldesign</title>
-    <sub-title lang="de">Kuscheliges in Luxusqualität</sub-title>
-    <desc lang="de">MONT CHALET bietet luxuriöse Heimtextilien aus kuscheligem Fellimitat in begeisternder Vielfalt. Im Mittelpunkt stehen hochwertige - oftmals aufeinander abgestimmte - Heimdecken, Plaids, gefüllten Kissen u. Kissenhüllen, Heizdecken, Fuß-, Nieren.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206150000 +0000" stop="20261206160000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206160000 +0000" stop="20261206170000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <sub-title lang="de">Jubiläumsshow</sub-title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206170000 +0000" stop="20261206180000 +0000"><title lang="de">ahuhu Haarpflege &amp; Haarstyling</title>
-    <desc lang="de">Ahuhu - das klingt nach Hawaii, langen Stränden, tropischen Früchten und Surfern im Meer. Und tatsächlich: In den hochwertigen und natürlichen ahuhu organic hair care Haarpflegeprodukten ist die hawaiianische Ahuhu-Pflanze enthalten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206180000 +0000" stop="20261206190000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206190000 +0000" stop="20261206200000 +0000"><title lang="de">Kipling Taschen</title>
-    <sub-title lang="de">So kommt Stil zum Tragen</sub-title>
-    <desc lang="de">Die belgische Marke KIPLING® bietet ein umfangreiches Sortiment an Casual-Taschen aus Nylon und passende Accessoires. Die Firma ist weltweit Marktführer im Bereich Nylontaschen und überzeugt durch verspielte und kreative Designs.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206200000 +0000" stop="20261206210000 +0000"><title lang="de">PLATINITY Schmuckkollektion</title>
-    <sub-title lang="de">Das kostbarste Edelmetall der Welt</sub-title>
-    <desc lang="de">Schmuck aus 950er oder 999er Platin, dem kostbarsten Edelmetall der Welt. Gezeigt werden sowohl reiner Platinschmuck als auch Schmuckstücke mit hochwertigen Diamanten und farbigen Edelsteinen. Luxus, der verführt!</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206210000 +0000" stop="20261206220000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206220000 +0000" stop="20261206230000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206230000 +0000" stop="20261207000000 +0000"><title lang="de">BÄRBEL DREXEL Natürlich Natur</title>
-    <sub-title lang="de">Rein natürliche Nahrungsergänzung</sub-title>
-    <desc lang="de">Seit 1996 steht BÄRBEL DREXEL für naturreine Premiumqualität und pflanzliche Rezepturen aus dem eigenen Naturlabor. Jedes Produkt wird sorgfältig vom erfahrenen Heilpraktiker-Team entwickelt - aus Liebe zur Natur und mit dem Anspruch.</desc>
-    <category lang="de">Shopping</category>
   </programme><programme channel="RADBRHD.de (m3u4u)" start="20261203234500 +0000" stop="20261204001000 +0000"><title lang="de">Ein kurzes Leben lang</title>
     <sub-title lang="de">Der Anfang vom Anfang</sub-title>
     <desc lang="de">Günther und Bettina sind verheiratet, leben aber schon lange getrennt. Hilde will die beiden wieder zusammenführen. Trickreich fädelt sie ein Rendezvous ein, das nach Bettinas anfänglichem Widerstand tatsächlich zur Versöhnung führt.</desc>
@@ -197296,132 +196474,6 @@ Tiger Woods.</desc>
   </programme><programme channel="ZiggoSport5.nl" start="20261207235500 +0000" stop="20261208002000 +0000"><title lang="nl">The Rising - Muhammad Ali en Magic Johnson</title>
     <sub-title lang="nl">S1E5 ║ Multisportevenement ║ AL</sub-title>
     <desc lang="nl">In deze aflevering o.a. bokslegende Muhammad Ali en basketballer Magic Johnson.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261203213000 +0000" stop="20261204003000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 1</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de eerste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204003000 +0000" stop="20261204010000 +0000"><title lang="nl">On The Bubble: Fighting for their Future</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204010000 +0000" stop="20261204060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204023000 +0000" stop="20261204060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204060000 +0000" stop="20261204090000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 1</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de eerste dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204090000 +0000" stop="20261204143000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204143000 +0000" stop="20261204150000 +0000"><title lang="nl">On The Bubble: Fighting for their Future</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204150000 +0000" stop="20261204160000 +0000"><title lang="nl">Presidents Cup 2026 Official Film</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204160000 +0000" stop="20261204173000 +0000"><title lang="nl">LPGA Tour Hoogtepunten - CME Group Tour Championship</title>
-    <sub-title lang="nl">S2026E163 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de CME Group Tour Championship, gespeeld op de Ritz Carlton Golf Resort en Tiburón Golf Club in Naples, Florida.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204173000 +0000" stop="20261204213000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204213000 +0000" stop="20261205003000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205003000 +0000" stop="20261205010000 +0000"><title lang="nl">Chase the ACE</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">We dagen drievoudig Major-winnaar Pádraig Harrington uit voor een van de meest iconische en geliefde series van de DP World Tour: Chase the Ace. Met één dag, 500 golfballen en een kans van 1 op 2.500 op succes, gaat Pádraig de uitdaging aan om tegen de verwachtingen in een hole-in-one te slaan.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205010000 +0000" stop="20261205060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205023000 +0000" stop="20261205060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205060000 +0000" stop="20261205090000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205090000 +0000" stop="20261205143000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205143000 +0000" stop="20261205150000 +0000"><title lang="nl">PGA European Tour Hoogtepunten - BMW Australian PGA Championship</title>
-    <sub-title lang="nl">S2026E367 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205150000 +0000" stop="20261205170000 +0000"><title lang="nl">LIVE: LPGA European Tour - Andalucia Costa del Sol Open de España: Dag 4</title>
-    <sub-title lang="nl">LPGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Andalucia Costa del Sol Open de España, gespeeld in Spanje.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205170000 +0000" stop="20261205220000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205220000 +0000" stop="20261206010100 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206010100 +0000" stop="20261206060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206023000 +0000" stop="20261206060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206060000 +0000" stop="20261206090000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206090000 +0000" stop="20261206143000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206143000 +0000" stop="20261206163000 +0000"><title lang="nl">LIVE: New York Golf Club - Motor City Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206163000 +0000" stop="20261206213500 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206213000 +0000" stop="20261207003000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206213500 +0000" stop="20261207004000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207004000 +0000" stop="20261207013000 +0000"><title lang="nl">EPGA Legends Tour Hoogtepunten - Champions UK European Senior Masters</title>
-    <sub-title lang="nl">S2026E60 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de Champions UK European Senior Masters, gespeeld in de European Legend Tour 2026.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207013000 +0000" stop="20261207033500 +0000"><title lang="nl">LIVE: Atlanta Drive GC - Los Angeles Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207033500 +0000" stop="20261207040000 +0000"><title lang="nl">PGA European Tour Hoogtepunten - BMW Australian PGA Championship</title>
-    <sub-title lang="nl">S2026E367 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207040000 +0000" stop="20261207060000 +0000"><title lang="nl">LIVE: LPGA European Tour - Andalucia Costa del Sol Open de España: Dag 4</title>
-    <sub-title lang="nl">LPGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Andalucia Costa del Sol Open de España, gespeeld in Spanje.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207060000 +0000" stop="20261207090000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207090000 +0000" stop="20261207120000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207120000 +0000" stop="20261207140000 +0000"><title lang="nl">LIVE: Atlanta Drive GC - Los Angeles Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207140000 +0000" stop="20261207150000 +0000"><title lang="nl">Presidents Cup 2026 Official Film</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207150000 +0000" stop="20261207170000 +0000"><title lang="nl">Capital.com Australian Open: Dag 4 (Samenvatting) - Capital.com Australian Open:</title>
-    <sub-title lang="nl">S2026E368 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Samenvatting van de vierde en laatste dag van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207170000 +0000" stop="20261207190000 +0000"><title lang="nl">Hero World Challenge: Dag 4 (Samenvatting) - Hero World Challenge: Dag 4</title>
-    <sub-title lang="nl">S2026E124 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Samenvatting van de vierde en laatste dag van de Hero World Challenge, gespeeld op de Albany Golf Club in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207190000 +0000" stop="20261207210000 +0000"><title lang="nl">Capital.com Australian Open: Dag 4 (Samenvatting) - Capital.com Australian Open:</title>
-    <sub-title lang="nl">S2026E368 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Samenvatting van de vierde en laatste dag van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207210000 +0000" stop="20261207230000 +0000"><title lang="nl">LIVE: Atlanta Drive GC - Los Angeles Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207230000 +0000" stop="20261207233000 +0000"><title lang="nl">PGA European Tour Hoogtepunten - BMW Australian PGA Championship</title>
-    <sub-title lang="nl">S2026E367 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207233000 +0000" stop="20261208023000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
   </programme><programme channel="eurosport1.de" start="20261203233000 +0000" stop="20261204003000 +0000"><title lang="de">Ski alpin: Weltcup Beaver Creek</title>
     <sub-title lang="de">Sport</sub-title>
   </programme><programme channel="eurosport1.de" start="20261204003000 +0000" stop="20261204073000 +0000"><title lang="de">Sendepause</title>
@@ -208650,6 +207702,670 @@ Conchata Ferrell - Berta.</desc>
     <rating>
       <value>0</value>
     </rating>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204000000 +0000" stop="20261204004500 +0000"><title lang="de">Echt Jetzt?</title>
+    <desc lang="de">Sasa Schwarzjirg und ihre Diskussionsrunde sprechen über kuriose und brandaktuelle Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204004500 +0000" stop="20261204013500 +0000"><title lang="de">Echt Jetzt?</title>
+    <desc lang="de">Sasa Schwarzjirg und ihre Diskussionsrunde sprechen über kuriose und brandaktuelle Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204013500 +0000" stop="20261204022000 +0000"><title lang="de">Echt Jetzt?</title>
+    <desc lang="de">Sasa Schwarzjirg und ihre Diskussionsrunde sprechen über kuriose und brandaktuelle Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204022000 +0000" stop="20261204031000 +0000"><title lang="de">Hofbräuhaus Kult &amp; Mythos</title>
+    <desc lang="de">Die Dokumentation erzählt die Geschichte des Hofbräuhauses von der Gründung des Biers und der Gastronomie. Kein anderer Platz zieht die Menschen so magisch an und fasziniert die Gäste. Jeder, der München besucht, will dieses einmalige Flair erleben.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204031000 +0000" stop="20261204040000 +0000"><title lang="de">Message Macht Medien</title>
+    <desc lang="de">Als Experte für Medien und Politik spricht Buchautor und Kommunikationsleiter Gerald Fleischmann mit ausgewählten Gästen. Im Mittelpunkt stehen die Mechanismen der Öffentlichkeit. Außerdem geht es um Codes und verborgene Botschaften.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204040000 +0000" stop="20261204042500 +0000"><title lang="de">Krone Live - Die Meinungen</title>
+    <desc lang="de">Das denken unser Leser, User und Seher über die heißesten Themen des Landes.</desc>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204042500 +0000" stop="20261204051500 +0000"><title lang="de">Berggespräche</title>
+    <desc lang="de">Die Sendung entführt prominente Persönlichkeiten in die Berge und führt dabei mit ihnen Gespräche. Dadurch gelangen sie in die schönsten Wanderregionen Europas - von den Dolomiten Südtirols, über die Alpen Österreichs bis zu den Sanddünen Sylts.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204051500 +0000" stop="20261204060000 +0000"><title lang="de">Berggespräche</title>
+    <desc lang="de">Die Sendung entführt prominente Persönlichkeiten in die Berge und führt dabei mit ihnen Gespräche. Dadurch gelangen sie in die schönsten Wanderregionen Europas - von den Dolomiten Südtirols, über die Alpen Österreichs bis zu den Sanddünen Sylts.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204060000 +0000" stop="20261204062000 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204062000 +0000" stop="20261204062500 +0000"><title lang="de">G'sund bleiben</title>
+    <desc lang="de">Fitness- und Wohlfühl-Expertin Yasmina Kobza zeigt, wie Gesundheit und Lebensfreude zusammenhängen. Sie gibt wertvolle Tipps, die leicht im Alltag umsetzbar sind, und zeigt einfache, aber effiziente Übungen für Körper und Seele.</desc>
+    <category lang="de">Health</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204062500 +0000" stop="20261204071500 +0000"><title lang="de">Wien - Diese Stadt ist anders</title>
+    <desc lang="de">Zwischen Kaffeehauskultur und Kreativszene wird das besondere Flair von Wien neu entdeckt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204071500 +0000" stop="20261204080500 +0000"><title lang="de">Die Weltstadt in Bayern</title>
+    <desc lang="de">Der Glanz, die Geschichte und das Lebensgefühl der bayerischen Metropole München wird vorgestellt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204080500 +0000" stop="20261204083500 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204083500 +0000" stop="20261204093000 +0000"><title lang="de">Uhren aus Leidenschaft</title>
+    <desc lang="de">Wer den Mainstream umgeht, sich andere Wege sucht und auf abgelegene Pfade trifft, der begegnet meist tiefgründige Geschichten, empathischen Menschen, echtem Handwerk, reichlich Innovation und viel, sehr viel Leidenschaft für Uhren.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204093000 +0000" stop="20261204100000 +0000"><title lang="de">Brennpunkt Medien</title>
+    <desc lang="de">Die digitale Welt befindet sich im starken Wandel. Prozesse, Maschinen und Algorithmen werden immer klüger. Werden wir dadurch zunehmend abhängiger und wie wichtig ist Medienkompetenz für unsere Zukunft? Wöchentlich NEU, Mittwoch 21:15 auf krone.tv.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204100000 +0000" stop="20261204102000 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204102000 +0000" stop="20261204110000 +0000"><title lang="de">Genussland Österreich</title>
+    <desc lang="de">Die Sendung ist auf der Suche nach dem kulinarisch Schönen, Guten und Wahren in Österreich.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204110000 +0000" stop="20261204113500 +0000"><title lang="de">Krone zu Mittag</title>
+    <desc lang="de">Alle News, alle Trends, alle Storys zum Tag live aus dem krone.tv-Studio.</desc>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204113500 +0000" stop="20261204115000 +0000"><title lang="de">Rezept der Woche</title>
+    <desc lang="de">Die Köche Sarah Jahn und Peter Lehner zeigen jede Woche köstliche Gerichte zum Nachkochen.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204115000 +0000" stop="20261204120500 +0000"><title lang="de">Nachgefragt</title>
+    <desc lang="de">Die Sendung behandelt die wichtigsten Themen des Tages mit Experten und Politikern.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204120500 +0000" stop="20261204130000 +0000"><title lang="de">Berggespräche</title>
+    <desc lang="de">Die Sendung entführt prominente Persönlichkeiten in die Berge und führt dabei mit ihnen Gespräche. Dadurch gelangen sie in die schönsten Wanderregionen Europas - von den Dolomiten Südtirols, über die Alpen Österreichs bis zu den Sanddünen Sylts.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204130000 +0000" stop="20261204140000 +0000"><title lang="de">Berggespräche</title>
+    <desc lang="de">Die Sendung entführt prominente Persönlichkeiten in die Berge und führt dabei mit ihnen Gespräche. Dadurch gelangen sie in die schönsten Wanderregionen Europas - von den Dolomiten Südtirols, über die Alpen Österreichs bis zu den Sanddünen Sylts.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204140000 +0000" stop="20261204143500 +0000"><title lang="de">Krone zu Mittag</title>
+    <desc lang="de">Alle News, alle Trends, alle Storys zum Tag live aus dem krone.tv-Studio.</desc>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204143500 +0000" stop="20261204150500 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204150500 +0000" stop="20261204160500 +0000"><title lang="de">Uhren aus Leidenschaft</title>
+    <desc lang="de">Wer den Mainstream umgeht, sich andere Wege sucht und auf abgelegene Pfade trifft, der begegnet meist tiefgründige Geschichten, empathischen Menschen, echtem Handwerk, reichlich Innovation und viel, sehr viel Leidenschaft für Uhren.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204160500 +0000" stop="20261204163000 +0000"><title lang="de">Brennpunkt Medien</title>
+    <desc lang="de">Die digitale Welt befindet sich im starken Wandel. Prozesse, Maschinen und Algorithmen werden immer klüger. Werden wir dadurch zunehmend abhängiger und wie wichtig ist Medienkompetenz für unsere Zukunft? Wöchentlich NEU, Mittwoch 21:15 auf krone.tv.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204163000 +0000" stop="20261204170000 +0000"><title lang="de">Krone News LIVE</title>
+    <desc lang="de">Es wird über die wichtigsten Nachrichten, alle Trends und interessante Storys berichtet.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204170000 +0000" stop="20261204172500 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204172500 +0000" stop="20261204175500 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204175500 +0000" stop="20261204182500 +0000"><title lang="de">Watchlist</title>
+    <desc lang="de">Wir werfen einen Blick auf die Highlights aus Kino und Streaming. Dabei werfen wir einen Blick auf Neuerscheinungen und stellen die sehenswertesten Filme und Serien vor, die sich einen Platz auf der persönlichen Watchlist verdient haben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204182500 +0000" stop="20261204185500 +0000"><title lang="de">Nachgefragt</title>
+    <desc lang="de">Die Sendung behandelt die wichtigsten Themen des Tages mit Experten und Politikern.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204185500 +0000" stop="20261204191000 +0000"><title lang="de">Adabei am Abend</title>
+    <desc lang="de">Society-News, Events und Skandale: wir erfahren, was sich in der Welt der Reichen und Schönen tut.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204191000 +0000" stop="20261204191500 +0000"><title lang="de">Krone News LIVE</title>
+    <desc lang="de">Es wird über die wichtigsten Nachrichten, alle Trends und interessante Storys berichtet.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204191500 +0000" stop="20261204203000 +0000"><title lang="de">Normal reden mit Katia Wagner</title>
+    <desc lang="de">Katia Wagner trifft Prominente, Politiker und Gäste zu unvorhergesehenen Gesprächen an alltäglichen Orten wie im Auto oder beim Essen - ohne vorbereitete Fragen, bei denen alles passieren kann und wo niemand weiß, wohin das Gespräch führt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204203000 +0000" stop="20261204210000 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204210000 +0000" stop="20261204213000 +0000"><title lang="de">Watchlist</title>
+    <desc lang="de">Wir werfen einen Blick auf die Highlights aus Kino und Streaming. Dabei werfen wir einen Blick auf Neuerscheinungen und stellen die sehenswertesten Filme und Serien vor, die sich einen Platz auf der persönlichen Watchlist verdient haben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204213000 +0000" stop="20261204223000 +0000"><title lang="de">Sportkrone Inside</title>
+    <desc lang="de">Immer montags und freitags erhalten Sie alle Fußball-Infos rund um das ÖFB-Nationalteam, die heimische Bundesliga, die internationalen Top-Vereine und thematisieren wir Aufreger sowie Schlagzeilen rund um das runde Leder.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204223000 +0000" stop="20261204232000 +0000"><title>Sportkrone Inside: Ski</title>
+    <category>Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261204232000 +0000" stop="20261205000500 +0000"><title lang="de">Mehr als Hopfen und Malz</title>
+    <desc lang="de">Es gibt interessante Geschichten und Genüsse rund ums Bier und jenseits von Hopfen und Malz.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205000500 +0000" stop="20261205005500 +0000"><title lang="de">Genial Viral - Die Millionen Klicks</title>
+    <desc lang="de">In der Sendung werden die lustigsten, herzigsten und schrägsten Clips aus dem Internet gezeigt.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205005500 +0000" stop="20261205014000 +0000"><title lang="de">Genial Viral - Die Millionen Klicks</title>
+    <desc lang="de">In der Sendung werden die lustigsten, herzigsten und schrägsten Clips aus dem Internet gezeigt.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205014000 +0000" stop="20261205022500 +0000"><title lang="de">Genial Viral - Die Millionen Klicks</title>
+    <desc lang="de">In der Sendung werden die lustigsten, herzigsten und schrägsten Clips aus dem Internet gezeigt.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205022500 +0000" stop="20261205031000 +0000"><title lang="de">Genial Viral - Die Millionen Klicks</title>
+    <desc lang="de">In der Sendung werden die lustigsten, herzigsten und schrägsten Clips aus dem Internet gezeigt.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205031000 +0000" stop="20261205033000 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205033000 +0000" stop="20261205035500 +0000"><title lang="de">Watchlist</title>
+    <desc lang="de">Wir werfen einen Blick auf die Highlights aus Kino und Streaming. Dabei werfen wir einen Blick auf Neuerscheinungen und stellen die sehenswertesten Filme und Serien vor, die sich einen Platz auf der persönlichen Watchlist verdient haben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205035500 +0000" stop="20261205042500 +0000"><title lang="de">Krone Live - Die Meinungen</title>
+    <desc lang="de">Das denken unser Leser, User und Seher über die heißesten Themen des Landes.</desc>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205042500 +0000" stop="20261205051500 +0000"><title lang="de">Milch aus Leidenschaft</title>
+    <desc lang="de">Milch ist eines der Genussmittel, das aus Leidenschaft entsteht. Der genaue Prozess wird gezeigt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205051500 +0000" stop="20261205060000 +0000"><title lang="de">Der Geschmack des Vergehens</title>
+    <desc lang="de">Wein aus Leidenschaft und Liebe gemacht.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205060000 +0000" stop="20261205062000 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205062000 +0000" stop="20261205071000 +0000"><title>Sportkrone Inside: Ski</title>
+    <category>Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205071000 +0000" stop="20261205074000 +0000"><title lang="de">Genussland Österreich</title>
+    <desc lang="de">Die Sendung ist auf der Suche nach dem kulinarisch Schönen, Guten und Wahren in Österreich.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205074000 +0000" stop="20261205080500 +0000"><title lang="de">Krone Gesund - Das Gesundheitsmagazin</title>
+    <desc lang="de">Die Sendung gibt Tipps für einen gesunden Lebenswandel und Ratschläge für ein besseres Leben.</desc>
+    <category lang="de">Health</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205080500 +0000" stop="20261205083000 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205083000 +0000" stop="20261205084000 +0000"><title lang="de">Rezept der Woche</title>
+    <desc lang="de">Die Köche Sarah Jahn und Peter Lehner zeigen jede Woche köstliche Gerichte zum Nachkochen.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205084000 +0000" stop="20261205093000 +0000"><title lang="de">Traumschiff auf Traumreise</title>
+    <desc lang="de">Ab in die Sonne lautet das Motto dieser Luxus-Kreuzfahrt, die durch das Mittelmeer führt - ein Traumschiff auf einer Traumreise. Der Start ist in Barcelona und führt über Neapel nach Rom, in die Toscana bis hin nach Marseille.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205093000 +0000" stop="20261205100000 +0000"><title lang="de">Die Habsburger</title>
+    <desc lang="de">Sie waren Könige und Kaiser. Sie herrschten über ein Weltreich und regierten mehr als 600 Jahre. Es ist eine Geschichte von Macht, Intrigen und unermesslichem Reichtum. Erzählt wird die Geschichte der Habsburger.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205100000 +0000" stop="20261205102000 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205102000 +0000" stop="20261205111500 +0000"><title lang="de">CLUB 3</title>
+    <desc lang="de">Die Chefredakteure der österreichischen Tageszeitungen sprechen mit Politikern zu aktuellen Themen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205111500 +0000" stop="20261205121000 +0000"><title lang="de">Message Macht Medien</title>
+    <desc lang="de">Als Experte für Medien und Politik spricht Buchautor und Kommunikationsleiter Gerald Fleischmann mit ausgewählten Gästen. Im Mittelpunkt stehen die Mechanismen der Öffentlichkeit. Außerdem geht es um Codes und verborgene Botschaften.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205121000 +0000" stop="20261205123500 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205123500 +0000" stop="20261205130500 +0000"><title lang="de">Watchlist</title>
+    <desc lang="de">Wir werfen einen Blick auf die Highlights aus Kino und Streaming. Dabei werfen wir einen Blick auf Neuerscheinungen und stellen die sehenswertesten Filme und Serien vor, die sich einen Platz auf der persönlichen Watchlist verdient haben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205130500 +0000" stop="20261205135500 +0000"><title lang="de">Das Stubaital - Wilde Küche. Weiches Herz</title>
+    <desc lang="de">Die Sendung ist unterwegs im Stubaital zwischen Natur, Geschmack und Gastfreundschaft.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205135500 +0000" stop="20261205145000 +0000"><title lang="de">Badischer Wein - Der Geschmack von Zeit</title>
+    <desc lang="de">Auf einer Genussreise durch Baden werden edle Weine und feine Genüsse präsentiert.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205145000 +0000" stop="20261205154000 +0000"><title lang="de">Hochgenuss am Arlberg</title>
+    <desc lang="de">Rund um den Arlberg gibt es vom Haubenlokal bis zur Hütte vielseitige Alpenküche mit Niveau.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205154000 +0000" stop="20261205163500 +0000"><title lang="de">Berner Oberland - Gletscher und feinstes Handwerk</title>
+    <desc lang="de">Im Berner Oberland kann man auf majestätische Gletscher sowie alte Handwerkstraditionen treffen.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205163500 +0000" stop="20261205170000 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205170000 +0000" stop="20261205172500 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205172500 +0000" stop="20261205182000 +0000"><title lang="de">Kulturelle Reise durch Portugal</title>
+    <desc lang="de">Eine kulturelle Reise durch Portugal: Tradition, Genuss und Lebensfreude stehen im Mittelpunkt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205182000 +0000" stop="20261205191500 +0000"><title lang="de">Das ist Tunesien</title>
+    <desc lang="de">In dieser Folge geht es um würzige Aromen, uralte Rezepte und moderne Genießer aus Tunesien.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205191500 +0000" stop="20261205201500 +0000"><title lang="de">Die Geschichte des Traktor</title>
+    <desc lang="de">Traktoren zählen zu den wichtigsten technischen Errungenschaften der Menschheit. Der Traktor ist das elementare Kraftfahrzeug auf jedem Bauernhof und unmittelbar mit dem Anbau landwirtschaftlicher Erzeugnisse verbunden.</desc>
+    <category lang="de">Science</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205201500 +0000" stop="20261205211500 +0000"><title lang="de">Stadtlabor</title>
+    <desc lang="de">Der Wiener Weg der Ressourcenschonung und Kreislaufwirtschaft wurde vor Kurzem präsentiert: Im Mittelpunkt steht dabei vor allem das Thema Ressourcenschonung, also der achtsame Umgang mit unseren natürlichen Lebensgrundlagen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205211500 +0000" stop="20261205221500 +0000"><title lang="de">Normal reden mit Katia Wagner</title>
+    <desc lang="de">Katia Wagner trifft Prominente, Politiker und Gäste zu unvorhergesehenen Gesprächen an alltäglichen Orten wie im Auto oder beim Essen - ohne vorbereitete Fragen, bei denen alles passieren kann und wo niemand weiß, wohin das Gespräch führt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205221500 +0000" stop="20261205231000 +0000"><title lang="de">Muenchen - Bier, Barock und Moderne</title>
+    <desc lang="de">Absolute Kultstädte in einzigartigen Blickwinkeln.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205231000 +0000" stop="20261205235500 +0000"><title lang="de">Athen - Metropole des Handwerks</title>
+    <desc lang="de">In der Ausgabe geht es diesmal um die Stadt Athen mit dem Thema "Metropole des Handwerks".</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261205235500 +0000" stop="20261206004000 +0000"><title lang="de">Die Geschichte des Traktor</title>
+    <desc lang="de">Traktoren zählen zu den wichtigsten technischen Errungenschaften der Menschheit. Der Traktor ist das elementare Kraftfahrzeug auf jedem Bauernhof und unmittelbar mit dem Anbau landwirtschaftlicher Erzeugnisse verbunden.</desc>
+    <category lang="de">Science</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206004000 +0000" stop="20261206012500 +0000"><title lang="de">Stadtlabor</title>
+    <desc lang="de">Der Wiener Weg der Ressourcenschonung und Kreislaufwirtschaft wurde vor Kurzem präsentiert: Im Mittelpunkt steht dabei vor allem das Thema Ressourcenschonung, also der achtsame Umgang mit unseren natürlichen Lebensgrundlagen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206012500 +0000" stop="20261206021000 +0000"><title lang="de">Normal reden mit Katia Wagner</title>
+    <desc lang="de">Katia Wagner trifft Prominente, Politiker und Gäste zu unvorhergesehenen Gesprächen an alltäglichen Orten wie im Auto oder beim Essen - ohne vorbereitete Fragen, bei denen alles passieren kann und wo niemand weiß, wohin das Gespräch führt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206021000 +0000" stop="20261206025500 +0000"><title lang="de">Muenchen - Bier, Barock und Moderne</title>
+    <desc lang="de">Absolute Kultstädte in einzigartigen Blickwinkeln.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206025500 +0000" stop="20261206034000 +0000"><title lang="de">Athen - Metropole des Handwerks</title>
+    <desc lang="de">In der Ausgabe geht es diesmal um die Stadt Athen mit dem Thema "Metropole des Handwerks".</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206034000 +0000" stop="20261206042500 +0000"><title lang="de">Krone Live - Die Meinungen</title>
+    <desc lang="de">Das denken unser Leser, User und Seher über die heißesten Themen des Landes.</desc>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206042500 +0000" stop="20261206051500 +0000"><title lang="de">Nürnberg - Modern und tiefgründig</title>
+    <desc lang="de">Nürnberg bewegt sich zwischen Geschichte, Gegenwart und überraschend urbanem Flair.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206051500 +0000" stop="20261206060000 +0000"><title lang="de">Goldene Tage am Wörthersee</title>
+    <desc lang="de">Im Licht der goldenen Jahreszeiten werden Idylle und Genussmomente am Wörthersee erlebt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206060000 +0000" stop="20261206062000 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206062000 +0000" stop="20261206071500 +0000"><title lang="de">Salzburg - Zwischen Nockerl und Festspielen</title>
+    <desc lang="de">Salzburg bietet von exquisiter Küche bis zu den weltberühmten Festspielen ein vielseitiges Programm.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206071500 +0000" stop="20261206080500 +0000"><title lang="de">Stadtlabor</title>
+    <desc lang="de">Der Wiener Weg der Ressourcenschonung und Kreislaufwirtschaft wurde vor Kurzem präsentiert: Im Mittelpunkt steht dabei vor allem das Thema Ressourcenschonung, also der achtsame Umgang mit unseren natürlichen Lebensgrundlagen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206080500 +0000" stop="20261206083500 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206083500 +0000" stop="20261206085500 +0000"><title lang="de">Krone Gesund - Das Gesundheitsmagazin</title>
+    <desc lang="de">Die Sendung gibt Tipps für einen gesunden Lebenswandel und Ratschläge für ein besseres Leben.</desc>
+    <category lang="de">Health</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206085500 +0000" stop="20261206100000 +0000"><title>Sportkrone Inside: Ski</title>
+    <category>Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206100000 +0000" stop="20261206102500 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206102500 +0000" stop="20261206112000 +0000"><title lang="de">Nachgefragt</title>
+    <desc lang="de">Die Sendung behandelt die wichtigsten Themen des Tages mit Experten und Politikern.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206112000 +0000" stop="20261206120500 +0000"><title lang="de">Brennpunkt Medien</title>
+    <desc lang="de">Die digitale Welt befindet sich im starken Wandel. Prozesse, Maschinen und Algorithmen werden immer klüger. Werden wir dadurch zunehmend abhängiger und wie wichtig ist Medienkompetenz für unsere Zukunft? Wöchentlich NEU, Mittwoch 21:15 auf krone.tv.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206120500 +0000" stop="20261206130500 +0000"><title lang="de">CLUB 3</title>
+    <desc lang="de">Die Chefredakteure der österreichischen Tageszeitungen sprechen mit Politikern zu aktuellen Themen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206130500 +0000" stop="20261206135500 +0000"><title lang="de">Message Macht Medien</title>
+    <desc lang="de">Als Experte für Medien und Politik spricht Buchautor und Kommunikationsleiter Gerald Fleischmann mit ausgewählten Gästen. Im Mittelpunkt stehen die Mechanismen der Öffentlichkeit. Außerdem geht es um Codes und verborgene Botschaften.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206135500 +0000" stop="20261206144500 +0000"><title lang="de">Die raue Perle der Nordsee</title>
+    <desc lang="de">Auf Sylt findet man neben norddeutschen Eigenarten raue Natur und weite Landschaften.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206144500 +0000" stop="20261206153500 +0000"><title>Kapstadt isst anders</title>
+    <category>Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206153500 +0000" stop="20261206170000 +0000"><title lang="de">Wiener Wissen</title>
+    <desc lang="de">In diesem Talkformat diskutieren renommierte Wissenschaftler über aktuelle Themen unserer Zeit, die uns im Alltag betreffen. Zu spannenden Themen werden spannende Fragen gestellt, die höchst interessante Antworten versprechen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206170000 +0000" stop="20261206172500 +0000"><title lang="de">Philipp bewegt</title>
+    <desc lang="de">Philipp Jelinek stellt verschiedene Fitness-Übungen vor, die einfach nachgemacht werden können.</desc>
+    <category lang="de">Self improvement</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206172500 +0000" stop="20261206175500 +0000"><title lang="de">Krone Sport-Talk</title>
+    <desc lang="de">In dieser Sendung sind Österreichs Top-Sportler für ein Hintergrundgespräch zu Gast.</desc>
+    <category lang="de">Sports talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206175500 +0000" stop="20261206182000 +0000"><title lang="de">Nachgefragt</title>
+    <desc lang="de">Die Sendung behandelt die wichtigsten Themen des Tages mit Experten und Politikern.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206182000 +0000" stop="20261206185000 +0000"><title lang="de">Adabei Prime</title>
+    <desc lang="de">Society hautnah miterleben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206185000 +0000" stop="20261206191500 +0000"><title lang="de">Watchlist</title>
+    <desc lang="de">Wir werfen einen Blick auf die Highlights aus Kino und Streaming. Dabei werfen wir einen Blick auf Neuerscheinungen und stellen die sehenswertesten Filme und Serien vor, die sich einen Platz auf der persönlichen Watchlist verdient haben.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206191500 +0000" stop="20261206201500 +0000"><title lang="de">Message Macht Medien</title>
+    <desc lang="de">Als Experte für Medien und Politik spricht Buchautor und Kommunikationsleiter Gerald Fleischmann mit ausgewählten Gästen. Im Mittelpunkt stehen die Mechanismen der Öffentlichkeit. Außerdem geht es um Codes und verborgene Botschaften.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206201500 +0000" stop="20261206211500 +0000"><title lang="de">Nordeseeleben bei Gegenwind</title>
+    <desc lang="de">Das Leben an der Nordsee mit seinen rauen Küsten und dem Alltag im Takt der Gezeiten wird erkundet.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206211500 +0000" stop="20261206221500 +0000"><title lang="de">Normal reden mit Katia Wagner</title>
+    <desc lang="de">Katia Wagner trifft Prominente, Politiker und Gäste zu unvorhergesehenen Gesprächen an alltäglichen Orten wie im Auto oder beim Essen - ohne vorbereitete Fragen, bei denen alles passieren kann und wo niemand weiß, wohin das Gespräch führt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206221500 +0000" stop="20261206232000 +0000"><title lang="de">Message Macht Medien</title>
+    <desc lang="de">Als Experte für Medien und Politik spricht Buchautor und Kommunikationsleiter Gerald Fleischmann mit ausgewählten Gästen. Im Mittelpunkt stehen die Mechanismen der Öffentlichkeit. Außerdem geht es um Codes und verborgene Botschaften.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KRONEHD.at (m3u4u)" start="20261206232000 +0000" stop="20261207001000 +0000"><title lang="de">Nordeseeleben bei Gegenwind</title>
+    <desc lang="de">Das Leben an der Nordsee mit seinen rauen Küsten und dem Alltag im Takt der Gezeiten wird erkundet.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204000000 +0000" stop="20261204001500 +0000"><title lang="de">Regional Kompakt</title>
+    <desc lang="de">Die Sendung präsentiert Nachrichten aus der Region in einem leicht verständlichen, kompakten Format.</desc>
+    <category lang="de">Community</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204001500 +0000" stop="20261204010500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204010500 +0000" stop="20261204020000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204020000 +0000" stop="20261204025000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204025000 +0000" stop="20261204030500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204030500 +0000" stop="20261204031500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204031500 +0000" stop="20261204033000 +0000"><title>Hirngehört</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204033000 +0000" stop="20261204040000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204040000 +0000" stop="20261204045000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204045000 +0000" stop="20261204050000 +0000"><title lang="de">KURIER TV Aktuell</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204050000 +0000" stop="20261204080000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204080000 +0000" stop="20261204110000 +0000"><title lang="de">MediaShop</title>
+    <desc lang="de">Die Sendung stellt neue Produktinnovationen vor. Die Zuschauer können direkt von zu Hause bestellen.</desc>
+    <category lang="de">Shopping</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204110000 +0000" stop="20261204110100 +0000"><title lang="de">KURIER TV Newsflash</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204110100 +0000" stop="20261204114500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204114500 +0000" stop="20261204120000 +0000"><title lang="de">Kurier Talk</title>
+    <desc lang="de">In einer lockeren Talkrunde gibt es interessante Gespräche über unterschiedliche Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204120000 +0000" stop="20261204120100 +0000"><title lang="de">KURIER TV Newsflash</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204120100 +0000" stop="20261204124500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204124500 +0000" stop="20261204130000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204130000 +0000" stop="20261204130100 +0000"><title lang="de">KURIER TV Newsflash</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204130100 +0000" stop="20261204134500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204134500 +0000" stop="20261204140000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204140000 +0000" stop="20261204140100 +0000"><title lang="de">KURIER TV Newsflash</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204140100 +0000" stop="20261204144500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204144500 +0000" stop="20261204150000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204150000 +0000" stop="20261204150100 +0000"><title lang="de">KURIER TV Newsflash</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204150100 +0000" stop="20261204153000 +0000"><title lang="de">Salon Salomon</title>
+    <desc lang="de">In der Interview-Reihe begrüßt die Moderatorin Martina Salomon verschiedene Gäste.</desc>
+    <category lang="de">Interview</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204153000 +0000" stop="20261204160000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204160000 +0000" stop="20261204160500 +0000"><title lang="de">Kurier News</title>
+    <desc lang="de">Die Sendung berichtet über die aktuellsten Geschehnisse in der Region und informiert immer über Politik, Wirtschaft, Sport, Kultur und Gesellschaft. Die Redaktion informiert dabei immer schnell, direkt und aus nächster Nähe.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204160500 +0000" stop="20261204161000 +0000"><title lang="de">KURIER TV Aktuell</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204161000 +0000" stop="20261204163000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204163000 +0000" stop="20261204164500 +0000"><title lang="de">Motor TV</title>
+    <desc lang="de">In dieser Sendung werden verschiedene Automodelle getestet.</desc>
+    <category lang="de">Auto</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204164500 +0000" stop="20261204170000 +0000"><title>Leben</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204170000 +0000" stop="20261204170500 +0000"><title lang="de">Kurier News</title>
+    <desc lang="de">Die Sendung berichtet über die aktuellsten Geschehnisse in der Region und informiert immer über Politik, Wirtschaft, Sport, Kultur und Gesellschaft. Die Redaktion informiert dabei immer schnell, direkt und aus nächster Nähe.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204170500 +0000" stop="20261204173000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204173000 +0000" stop="20261204180000 +0000"><title>Genußland Österreich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204180000 +0000" stop="20261204180500 +0000"><title lang="de">Kurier News</title>
+    <desc lang="de">Die Sendung berichtet über die aktuellsten Geschehnisse in der Region und informiert immer über Politik, Wirtschaft, Sport, Kultur und Gesellschaft. Die Redaktion informiert dabei immer schnell, direkt und aus nächster Nähe.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204180500 +0000" stop="20261204183000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204183000 +0000" stop="20261204184500 +0000"><title lang="de">Motor TV</title>
+    <desc lang="de">In dieser Sendung werden verschiedene Automodelle getestet.</desc>
+    <category lang="de">Auto</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204184500 +0000" stop="20261204190000 +0000"><title>Hirngehört</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204190000 +0000" stop="20261204190500 +0000"><title lang="de">Kurier News</title>
+    <desc lang="de">Die Sendung berichtet über die aktuellsten Geschehnisse in der Region und informiert immer über Politik, Wirtschaft, Sport, Kultur und Gesellschaft. Die Redaktion informiert dabei immer schnell, direkt und aus nächster Nähe.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204190500 +0000" stop="20261204191500 +0000"><title lang="de">KURIER TV Aktuell</title>
+    <desc lang="de">Die Sendung fasst die aktuellen Ereignisse und Themen des Tages kompakt zusammen.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204191500 +0000" stop="20261204200000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204200000 +0000" stop="20261204211500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204211500 +0000" stop="20261204220000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204220000 +0000" stop="20261204224500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204224500 +0000" stop="20261204230000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204230000 +0000" stop="20261204231500 +0000"><title lang="de">Kurier Talk</title>
+    <desc lang="de">In einer lockeren Talkrunde gibt es interessante Gespräche über unterschiedliche Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204231500 +0000" stop="20261204232500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204232500 +0000" stop="20261204233000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261204233000 +0000" stop="20261205001500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205001500 +0000" stop="20261205010000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205010000 +0000" stop="20261205011000 +0000"><title lang="de">Kurier Talk</title>
+    <desc lang="de">In einer lockeren Talkrunde gibt es interessante Gespräche über unterschiedliche Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205011000 +0000" stop="20261205012000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205012000 +0000" stop="20261205021000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205021000 +0000" stop="20261205030000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205030000 +0000" stop="20261205031500 +0000"><title lang="de">Kurier Talk</title>
+    <desc lang="de">In einer lockeren Talkrunde gibt es interessante Gespräche über unterschiedliche Themen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205031500 +0000" stop="20261205032500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205032500 +0000" stop="20261205033000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205033000 +0000" stop="20261205040000 +0000"><title>Genußland Österreich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205040000 +0000" stop="20261205045000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205045000 +0000" stop="20261205050000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205050000 +0000" stop="20261205060000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205060000 +0000" stop="20261205064500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205064500 +0000" stop="20261205070000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205070000 +0000" stop="20261205073000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205073000 +0000" stop="20261205074500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205074500 +0000" stop="20261205080000 +0000"><title>Leben</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205080000 +0000" stop="20261205084500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205084500 +0000" stop="20261205090000 +0000"><title>Gute Küche</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205090000 +0000" stop="20261205094500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205094500 +0000" stop="20261205100000 +0000"><title>Hirngehört</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205100000 +0000" stop="20261205103000 +0000"><title>Genußland Österreich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205103000 +0000" stop="20261205104500 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205104500 +0000" stop="20261205110000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205110000 +0000" stop="20261205120000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205120000 +0000" stop="20261205125000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205125000 +0000" stop="20261205130000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205130000 +0000" stop="20261205134500 +0000"><title lang="de">Berggespräche</title>
+    <desc lang="de">Die Sendung entführt prominente Persönlichkeiten in die Berge und führt dabei mit ihnen Gespräche. Dadurch gelangen sie in die schönsten Wanderregionen Europas - von den Dolomiten Südtirols, über die Alpen Österreichs bis zu den Sanddünen Sylts.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205134500 +0000" stop="20261205140000 +0000"><title lang="de">Motor TV</title>
+    <desc lang="de">In dieser Sendung werden verschiedene Automodelle getestet.</desc>
+    <category lang="de">Auto</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205140000 +0000" stop="20261205144500 +0000"><title>Genußland Österreich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205144500 +0000" stop="20261205150000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205150000 +0000" stop="20261205155500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205155500 +0000" stop="20261205163000 +0000"><title lang="de">Salon Salomon</title>
+    <desc lang="de">In der Interview-Reihe begrüßt die Moderatorin Martina Salomon verschiedene Gäste.</desc>
+    <category lang="de">Interview</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205163000 +0000" stop="20261205170000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205170000 +0000" stop="20261205173000 +0000"><title>Bei Gebhart</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205173000 +0000" stop="20261205180000 +0000"><title>Herrlich Ehrlich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205180000 +0000" stop="20261205190000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205190000 +0000" stop="20261205191500 +0000"><title>Leben</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205191500 +0000" stop="20261205200000 +0000"><title>Genußland Österreich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205200000 +0000" stop="20261205210000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205210000 +0000" stop="20261205215000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205215000 +0000" stop="20261205220000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205220000 +0000" stop="20261205225000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205225000 +0000" stop="20261205230000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261205230000 +0000" stop="20261206000000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206000000 +0000" stop="20261206004500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206004500 +0000" stop="20261206010000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206010000 +0000" stop="20261206020000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206020000 +0000" stop="20261206025000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206025000 +0000" stop="20261206030000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206030000 +0000" stop="20261206035000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206035000 +0000" stop="20261206040000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206040000 +0000" stop="20261206044500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206044500 +0000" stop="20261206050000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206050000 +0000" stop="20261206060000 +0000"><title lang="de">Weekend Magazin KURIER TV</title>
+    <desc lang="de">In der Sendung werden die aktuellen Neuigkeiten und Berichte des Wochenendes gezeigt.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206060000 +0000" stop="20261206064500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206064500 +0000" stop="20261206070000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206070000 +0000" stop="20261206073000 +0000"><title lang="de">Salon Salomon</title>
+    <desc lang="de">In der Interview-Reihe begrüßt die Moderatorin Martina Salomon verschiedene Gäste.</desc>
+    <category lang="de">Interview</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206073000 +0000" stop="20261206074000 +0000"><title>Gute Küche</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206074000 +0000" stop="20261206080000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206080000 +0000" stop="20261206083000 +0000"><title>Hirngehört</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206083000 +0000" stop="20261206090000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206090000 +0000" stop="20261206094500 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206094500 +0000" stop="20261206100000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206100000 +0000" stop="20261206103000 +0000"><title lang="de">SKY Riesenrad Talk</title>
+    <desc lang="de">Zu sehen sind Sportgrößen und Prominente zu Gast am Riesenrad.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206103000 +0000" stop="20261206110000 +0000"><title>Herrlich Ehrlich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206110000 +0000" stop="20261206120000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206120000 +0000" stop="20261206125000 +0000"><title lang="de">Berggespräche</title>
+    <desc lang="de">Die Sendung entführt prominente Persönlichkeiten in die Berge und führt dabei mit ihnen Gespräche. Dadurch gelangen sie in die schönsten Wanderregionen Europas - von den Dolomiten Südtirols, über die Alpen Österreichs bis zu den Sanddünen Sylts.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206125000 +0000" stop="20261206130000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206130000 +0000" stop="20261206133000 +0000"><title lang="de">Salon Salomon</title>
+    <desc lang="de">In der Interview-Reihe begrüßt die Moderatorin Martina Salomon verschiedene Gäste.</desc>
+    <category lang="de">Interview</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206133000 +0000" stop="20261206134500 +0000"><title>Leben</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206134500 +0000" stop="20261206140000 +0000"><title lang="de">Motor TV</title>
+    <desc lang="de">In dieser Sendung werden verschiedene Automodelle getestet.</desc>
+    <category lang="de">Auto</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206140000 +0000" stop="20261206145000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206145000 +0000" stop="20261206150000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206150000 +0000" stop="20261206153000 +0000"><title>Genußland Österreich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206153000 +0000" stop="20261206160000 +0000"><title>Herrlich Ehrlich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206160000 +0000" stop="20261206161500 +0000"><title>INSIDE Talk</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206161500 +0000" stop="20261206170000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206170000 +0000" stop="20261206173000 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206173000 +0000" stop="20261206180000 +0000"><title>Herrlich Ehrlich</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206180000 +0000" stop="20261206190000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206190000 +0000" stop="20261206191500 +0000"><title>Leben</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206191500 +0000" stop="20261206201500 +0000"><title lang="de">KURIER TV Doku</title>
+    <desc lang="de">Erleben Sie einen spannenden Einblick in ein breites Spektrum faszinierender Themen!</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206201500 +0000" stop="20261206205000 +0000"><title lang="de">Salon Salomon</title>
+    <desc lang="de">In der Interview-Reihe begrüßt die Moderatorin Martina Salomon verschiedene Gäste.</desc>
+    <category lang="de">Interview</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206205000 +0000" stop="20261206214000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206214000 +0000" stop="20261206220000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206220000 +0000" stop="20261206225000 +0000"><title>Reisedokumentation</title>
+    <category>Special</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206225000 +0000" stop="20261206230000 +0000"><title lang="de">KURIER TV</title>
+    <desc lang="de">Das Magazin präsentiert aktuelle Themen, hält Tipps parat und zeigt Reportagen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="KURIER.at (m3u4u)" start="20261206230000 +0000" stop="20261207000000 +0000"><title>KURIER TV-Weekend</title>
+    <category>Special</category>
   </programme><programme channel="SAT1GAH.at (m3u4u)" start="20261203235000 +0000" stop="20261204003500 +0000"><title lang="de">Richterin Barbara Salesch</title>
     <sub-title lang="de">Linie 33</sub-title>
     <desc lang="de">Sarah sucht nach einem heftigen Streit mit ihrer Mutter Martha Unterschlupf bei Ronny und Yvonne. Die 17-jährige Schülerin kann einen Notruf an die Polizei aus der Wohnung des zwielichtigen Paares absetzen, bevor sie verschwindet.</desc>
